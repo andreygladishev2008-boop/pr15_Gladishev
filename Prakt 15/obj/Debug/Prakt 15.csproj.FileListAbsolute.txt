@@ -1,0 +1,10 @@
+C:\Users\305-10\Desktop\Prakt 15\bin\Debug\Prakt 15.exe.config
+C:\Users\305-10\Desktop\Prakt 15\bin\Debug\Prakt 15.exe
+C:\Users\305-10\Desktop\Prakt 15\bin\Debug\Prakt 15.pdb
+C:\Users\305-10\Desktop\Prakt 15\obj\Debug\Prakt 15.csproj.AssemblyReference.cache
+C:\Users\305-10\Desktop\Prakt 15\obj\Debug\Prakt_15.Form1.resources
+C:\Users\305-10\Desktop\Prakt 15\obj\Debug\Prakt_15.Properties.Resources.resources
+C:\Users\305-10\Desktop\Prakt 15\obj\Debug\Prakt 15.csproj.GenerateResource.cache
+C:\Users\305-10\Desktop\Prakt 15\obj\Debug\Prakt 15.csproj.CoreCompileInputs.cache
+C:\Users\305-10\Desktop\Prakt 15\obj\Debug\Prakt 15.exe
+C:\Users\305-10\Desktop\Prakt 15\obj\Debug\Prakt 15.pdb
